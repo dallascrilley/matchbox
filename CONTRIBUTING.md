@@ -9,7 +9,7 @@ packages: the standard library is enough to run the tests.
 
 ```bash
 git clone https://github.com/dallascrilley/matchbox.git
-cd cinderwell
+cd matchbox
 python3 -m unittest discover -s tests -t tests
 python3 examples/mock_teardown.py
 ```
